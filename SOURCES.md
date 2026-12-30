@@ -33,6 +33,12 @@ OpenAI 客户案例称，一项过去由五名资深工程师耗时三天的复�
 
 这些资料提供风险类别和技术参考，具体控制仍需按部署环境、供应商配置和组织政策核验。
 
+## 企业知识与数据集成参考
+
+- [Retrieval — OpenAI API](https://developers.openai.com/api/docs/guides/retrieval)：语义检索、向量存储、过滤和检索结果合成的官方技术说明。手册中的知识治理、权限传播和生产运维建议属于更广泛的工程设计，不能仅靠检索 API 自动实现。
+- [Event-driven architecture style — Microsoft Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven)：事件生产者、通道和消费者等集成架构概念参考。
+- [Integration architecture design — Microsoft Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/integration/integration-start-here)：企业系统集成方式与架构选择参考。
+
 ## 阅读与引用边界
 
 - 发布方案例提供的是特定组织、时间和工作流下的结果，不能直接预测其他项目收益。
