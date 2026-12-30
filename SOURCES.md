@@ -39,6 +39,14 @@ OpenAI 客户案例称，一项过去由五名资深工程师耗时三天的复�
 - [Event-driven architecture style — Microsoft Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven)：事件生产者、通道和消费者等集成架构概念参考。
 - [Integration architecture design — Microsoft Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/integration/integration-start-here)：企业系统集成方式与架构选择参考。
 
+## 提示词、审核与多模态参考
+
+- [Prompt engineering — OpenAI API](https://developers.openai.com/api/docs/guides/prompt-engineering)：提示词结构、指令表达与迭代评测的官方指南。提示词仍需结合应用权限、数据边界和本地回归集验证。
+- [Images and vision — OpenAI API](https://developers.openai.com/api/docs/guides/images-vision)：图像输入与视觉任务的官方接口说明。
+- [Audio and speech — OpenAI API](https://developers.openai.com/api/docs/guides/audio)：语音输入、转写和音频生成相关接口说明。具体能力和约束应按部署时文档核验。
+- [Realtime API — OpenAI API](https://developers.openai.com/api/docs/guides/realtime)：实时音频及低延迟交互的接口参考，不替代网络、用户体验和故障回退设计。
+- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)：用于组织风险治理与持续审查的通用框架，可辅助定义人工监督和上线责任。
+
 ## 阅读与引用边界
 
 - 发布方案例提供的是特定组织、时间和工作流下的结果，不能直接预测其他项目收益。
