@@ -23,6 +23,16 @@ AWS 案例称，DoorDash 与 AWS 团队在约两个月内完成可用于真实�
 
 OpenAI 客户案例称，一项过去由五名资深工程师耗时三天的复杂事件分析，在 Codex 辅助下于 30 分钟内完成；页面还介绍了 NTT DATA 的 Client Zero 做法、内部 OpenAI Center of Excellence 和安全治理安排。结果来自 OpenAI 发布的客户案例，不是独立审计报告。
 
+## Agent、工具调用与风险治理参考
+
+- [Function calling — OpenAI API](https://developers.openai.com/api/docs/guides/function-calling)：用于核对工具调用的接口机制与结构化参数能力。工具调用仍需应用侧权限和业务校验。
+- [Using tools — OpenAI API](https://developers.openai.com/api/docs/guides/tools)：用于了解工具集成方式；具体功能应以部署时的官方文档和可用配置为准。
+- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)：风险识别、治理和持续管理的通用框架。
+- [NIST AI RMF Generative AI Profile](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence)：面向生成式 AI 风险管理的补充资料。
+- [OWASP GenAI LLM Top 10](https://genai.owasp.org/llm-top-10/)：LLM 与生成式 AI 应用常见安全风险目录，适合作为威胁建模输入。
+
+这些资料提供风险类别和技术参考，具体控制仍需按部署环境、供应商配置和组织政策核验。
+
 ## 阅读与引用边界
 
 - 发布方案例提供的是特定组织、时间和工作流下的结果，不能直接预测其他项目收益。
