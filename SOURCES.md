@@ -1,6 +1,6 @@
 # 案例与来源说明
 
-本页列出手册第十九章使用的公开案例来源，便于读者核对原文和理解数字口径。
+本页列出总纲第十九章的公开案例及系列技术参考，便于读者核对原文、适用条件和数字口径。
 
 ## DoorDash：Dasher 支持自动化
 
@@ -46,6 +46,18 @@ OpenAI 客户案例称，一项过去由五名资深工程师耗时三天的复�
 - [Audio and speech — OpenAI API](https://developers.openai.com/api/docs/guides/audio)：语音输入、转写和音频生成相关接口说明。具体能力和约束应按部署时文档核验。
 - [Realtime API — OpenAI API](https://developers.openai.com/api/docs/guides/realtime)：实时音频及低延迟交互的接口参考，不替代网络、用户体验和故障回退设计。
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)：用于组织风险治理与持续审查的通用框架，可辅助定义人工监督和上线责任。
+
+## 进阶应用书：容量、语义与本地实验
+
+- [vLLM Metrics](https://docs.vllm.ai/en/latest/usage/metrics/)：推理服务指标参考。指标名与标签随版本变化，部署时应以实际版本和采集端点为准。
+- [Google SRE：Handling Overload](https://sre.google/sre-book/handling-overload/)：过载保护、容量和拒绝策略的工程参考。
+- [SQLite query_only](https://www.sqlite.org/pragma.html#pragma_query_only)：限制连接数据写入的行为，不等同租户隔离。
+- [SQLite Authorizer](https://www.sqlite.org/c3ref/set_authorizer.html)：SQL 准备阶段的授权回调。
+- [Python sqlite3](https://docs.python.org/3/library/sqlite3.html)：参数绑定、授权回调与进度处理接口。
+- [PostgreSQL Row Security Policies](https://www.postgresql.org/docs/current/ddl-rowsecurity.html)：行级安全策略与特殊角色的适用边界。
+- [dbt Semantic Layer](https://docs.getdbt.com/docs/use-dbt-semantic-layer/dbt-sl)：统一指标语义的产品参考，不是本地实验依赖。
+
+两本进阶书的数值来自公式计算、合成数据或固定种子的本地模拟；价格参数完全虚构，没有采用供应商实时报价。M/M/1 的到达与服务假设不等于真实 LLM 调度，KV 公式也不适用于所有模型架构。语义分析实验直接输入受控计划，不证明自然语言解析质量。复现步骤与输出见[实验说明](examples/README.md)。
 
 ## 阅读与引用边界
 
